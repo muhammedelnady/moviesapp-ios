@@ -22,15 +22,15 @@
 
 | | |
 |:---|:---|
-| 🪐 **Immersive Discovery** | Holographic rank cards, spatial audio cards & animated equalizer wave bars that adapt dynamically |
-| 📺 **Home Screen Widgets** | Small, medium & large WidgetKit widgets that sync seamlessly with the main app |
-| 🔗 **Deep Linking** | Custom URL scheme routing (e.g., `moviesapp://movie_details/123`) |
-| ▶️ **Native Playback** | AVFoundation player with playback speed, head-tracking & X-ray controls, streaming a public CC-BY sample clip |
-| 📡 **Google Cast** | Cast support via the Google Cast SDK |
-| 🌍 **Localization** | Multi-language support (🇬🇧 🇸🇦 🇬🇷 🇪🇸 🇫🇷 🇩🇪 🇯🇵) via String Catalogs |
-| 🌗 **Theming** | Cinematic Dark / Spatial Light / System with language & theme dialog |
-| ✨ **Fluid Motion** | Spring physics, matched geometry effects & a liquid bottom dock for premium transitions |
-| 🤖 **App Intents** | Exposes app actions to Siri, Shortcuts and system intelligence |
+| 🪐 **Immersive Discovery** | Holographic rank cards (`HolographicRankCard`), spatial audio lounge cards (`SpatialAudioCard`) & animated equalizer wave bars (`EqualizerWaveBar`) |
+| 📺 **Home Screen Widgets** | Small (`systemSmall`), medium (`systemMedium`) & large (`systemLarge`) WidgetKit widgets bundled in `MoviesWidgets` |
+| 🔗 **Deep Linking** | Custom URL scheme routing via `moviesapp://` (e.g., `moviesapp://movie_details/solaris_echo`, `moviesapp://player/solaris_echo?episode=1`) |
+| ▶️ **Native Playback** | AVFoundation player with playback rate selection (0.5x–2.0x), head-tracking toggle & X-ray cast controls, streaming a public CC-BY sample clip |
+| 📡 **Google Cast** | Cast integration via Google Cast SDK 4.8.3 |
+| 🌍 **Localization** | Multi-language support (🇬🇧 🇸🇦 🇬🇷 🇪🇸 🇫🇷 🇩🇪 🇯🇵) via String Catalogs (`Localizable.xcstrings`) with dynamic layout adaptation |
+| 🌗 **Theming** | Cinematic Dark (Obsidian) / Spatial Light (Quartz) / System with persistent settings in SwiftData and quick language & theme dialog |
+| ✨ **Fluid Motion** | Spring physics, matched geometry effects & a liquid bottom dock (`LiquidBottomDock`) for seamless navigation |
+| 🤖 **App Intents** | Exposes core app actions (`PlayMovieIntent`, `ToggleWatchlistIntent`) to Siri, Shortcuts, and system intelligence |
 
 ## 📸 Screenshots
 
@@ -58,25 +58,35 @@ flowchart LR
 ```
 
 ```
-MoviesApp/
-├── 🚀 App/                    # App entry, ContentView
-├── 🗄 Data/
-│   ├── Local/                 # SwiftData storage (AppStore)
-│   ├── Repositories/          # Repository implementations
-│   └── Static/                # Static movie catalog
-├── 💎 Domain/
-│   ├── agent/                 # App Intents
-│   ├── Models/                # Pure Swift models
-│   ├── Repositories/          # Protocols
-│   └── UseCases/              # Single-responsibility use cases
-├── 🖥 Presentation/
-│   ├── Components/            # Reusable SwiftUI components
-│   ├── DI/                    # DI container
-│   ├── Navigation/            # Route definitions
-│   ├── Screens/               # Home, Explore, Details, Player, Spatial, MySpace
-│   └── ViewModels/            # @Observable view models
-├── 🎨 Theme/                  # Colors, typography, spatial environment
-└── 📦 Resources/              # Info.plist, Localizable.xcstrings, ImageAssets
+moviesapp-ios/
+├── MoviesApp/
+│   ├── 🚀 App/                 # MoviesApp.swift, ContentView.swift
+│   ├── 🗄 Data/
+│   │   ├── Local/              # SwiftData persistent store (AppStore.swift)
+│   │   ├── Repositories/       # Repository implementations (RepositoryImpls.swift)
+│   │   └── Static/             # MovieStaticDataSource.swift (offline catalog, mock users)
+│   ├── 💎 Domain/
+│   │   ├── agent/              # App Intents (MoviesIntents.swift)
+│   │   ├── Models/             # Pure Swift domain models (Movie, Episode, AppSettings, Resource)
+│   │   ├── Repositories/       # Repository protocols (Repositories.swift)
+│   │   └── UseCases/           # Single-responsibility use cases (UseCases.swift)
+│   ├── 🖥 Presentation/
+│   │   ├── Components/         # MovieCard, EqualizerWaveBar, LiquidBottomDock, HolographicRankCard, SpatialAudioCard, LanguageThemeDialog
+│   │   ├── DI/                 # DIContainer.swift (live, preview, mock dependency injection)
+│   │   ├── Navigation/         # Route.swift (enum Route, deep linking parser)
+│   │   ├── Screens/            # HomeScreen, ExploreScreen, MovieDetailsScreen, PlayerScreen, SpatialLoungeScreen, MySpaceScreen
+│   │   └── ViewModels/         # @Observable view models (Home, Explore, Details, Player, MySpace, AppTheme)
+│   ├── 🎨 Theme/               # Brand colors, typography, spatial theme environments
+│   └── 📦 Resources/           # Info.plist, Localizable.xcstrings (7 languages), Secrets.example.xcconfig, ImageAssets
+├── 📺 MoviesWidgets/           # WidgetKit target
+│   ├── MoviesWidgetsBundle.swift
+│   ├── MoviesSmallWidget.swift
+│   ├── MoviesMediumWidget.swift
+│   ├── MoviesLargeWidget.swift
+│   └── MoviesWidgetShared.swift
+├── 🧪 MoviesAppTests/          # Unit, Domain, Repository, ViewModel & Route test suite
+├── 🎭 MoviesAppUITests/        # UI & smoke testing suite
+└── 📦 MoviesApp.xcodeproj/     # Xcode project definition
 ```
 
 ## 🧰 Tech Stack
@@ -85,19 +95,20 @@ MoviesApp/
 |:---|:---|
 | **UI** | SwiftUI, Observation (`@Observable`), WidgetKit |
 | **Concurrency** | Swift 6 strict concurrency, actors, structured tasks |
-| **Persistence** | SwiftData |
-| **Media** | AVFoundation |
-| **Casting** | Google Cast SDK |
-| **Images** | Kingfisher |
-| **Localization** | String Catalogs (`.xcstrings`) |
-| **Testing** | XCTest — unit, ViewModel & UI test targets |
+| **Persistence** | SwiftData (`AppStore.swift`) |
+| **Media Playback** | AVFoundation (`AVPlayer`, speed & head-tracking controls) |
+| **Casting** | Google Cast SDK 4.8.3 |
+| **Images** | Kingfisher 7.12.0 (with bundled offline-first `ImageAssets` resolver) |
+| **System / AI** | App Intents (`MoviesIntents.swift`) |
+| **Localization** | String Catalogs (`Localizable.xcstrings` supporting 7 languages) |
+| **Testing** | XCTest — unit, ViewModel, SwiftData & UI test targets |
 
 ## 🚀 Getting Started
 
 ### Prerequisites
 
 - **Xcode 16.0+** (project uses `objectVersion = 77`, iOS 17.0 SDK)
-- An iPhone simulator or physical device
+- An iPhone simulator or physical device running iOS 17.0+
 
 ### Setup
 
@@ -120,14 +131,13 @@ open MoviesApp.xcodeproj
 
 ## 🧪 Testing
 
-Run unit and UI tests natively through Xcode (`Cmd+U`), or:
+Run unit and UI tests natively through Xcode (`Cmd+U`), or via command line:
 
 ```bash
 xcodebuild test -scheme MoviesApp -destination 'platform=iOS Simulator,name=iPhone 17'
 ```
 
-`Package.swift` is verification-only and declares no dependencies, so it is not a
-substitute for the test above.
+A standalone `Package.swift` is also included for zero-dependency command-line validation.
 
 ## 📄 License
 
