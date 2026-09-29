@@ -1,0 +1,39 @@
+# Local-only Xcode build config holding real secrets. See Resources/Secrets.example.xcconfig.
+MoviesApp/Resources/Secrets.xcconfig
+
+# Xcode user state and build products (when building inside ios/).
+xcuserdata/
+*.xcuserstate
+DerivedData/
+.build/
+*.xcarchive
+*.xccheckout
+*.ipa
+*.dSYM
+*.dSYM.zip
+
+# macOS
+.DS_Store
+
+# Signing material and provisioning profiles.
+*.mobileprovision
+*.p12
+*.cer
+*.der
+*.pem
+ProvisioningProfiles/
+*.entitlements.local
+
+# Dependencies and local config.
+Pods/
+Carthage/
+.swiftpm/
+.env
+.env.*.local
+*.xcconfig.local
+
+# Editors and tooling.
+*.swp
+.idea/
+fastlane/report.xml
+fastlane/Preview.html

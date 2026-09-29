@@ -1,0 +1,630 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "action_download" : {
+      "comment" : "Action: download",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "تنزيل" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Laden" } },
+        "el" : { "stringUnit" : { "state" : "translated", "value" : "Λήψη" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Download" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Descargar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Télécharger" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ダウンロード" } }
+      }
+    },
+    "action_explore_all" : {
+      "comment" : "Action: explore all",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "استكشف الكل" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Alle entdecken" } },
+        "el" : { "stringUnit" : { "state" : "translated", "value" : "Εξερεύνηση όλων" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Explore All" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Explorar todo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Tout explorer" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "すべて探索" } }
+      }
+    },
+    "action_info" : {
+      "comment" : "Action: info",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "معلومات" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Info" } },
+        "el" : { "stringUnit" : { "state" : "translated", "value" : "Πληροφορίες" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Info" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Info" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Infos" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "詳細情報" } }
+      }
+    },
+    "action_my_list" : {
+      "comment" : "Action: saved titles",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "المحفوظات" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Gespeichert" } },
+        "el" : { "stringUnit" : { "state" : "translated", "value" : "Αποθηκευμένα" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Saved" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Guardados" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Enregistrés" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "保存済み" } }
+      }
+    },
+    "action_rate" : {
+      "comment" : "Action: rate",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "تقييم" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Bewerten" } },
+        "el" : { "stringUnit" : { "state" : "translated", "value" : "Αξιολόγηση" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Rate" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Valorar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Noter" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "評価" } }
+      }
+    },
+    "action_see_all" : {
+      "comment" : "Action: see all",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "عرض الكل" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Alle ansehen" } },
+        "el" : { "stringUnit" : { "state" : "translated", "value" : "Προβολή όλων" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "See All" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Ver todo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Tout voir" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "すべて見る" } }
+      }
+    },
+    "app_name" : {
+      "comment" : "App display name",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "معرض أفلام سينمائي" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Movies App Showcase" } },
+        "el" : { "stringUnit" : { "state" : "translated", "value" : "Movies App Showcase" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Movies App Showcase" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Movies App Showcase" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Movies App Showcase" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "Movies App Showcase" } }
+      }
+    },
+    "btn_details" : {
+      "comment" : "Button: details",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "التفاصيل" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Details" } },
+        "el" : { "stringUnit" : { "state" : "translated", "value" : "Λεπτομέρειες" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Details" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Detalles" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Détails" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "詳細" } }
+      }
+    },
+    "btn_done" : {
+      "comment" : "Button: done",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "تم" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Fertig" } },
+        "el" : { "stringUnit" : { "state" : "translated", "value" : "Τέλος" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Done" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Listo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Terminé" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "完了" } }
+      }
+    },
+    "btn_download_season" : {
+      "comment" : "Button: download season 1",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "تنزيل الموسم 1" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Staffel 1 laden" } },
+        "el" : { "stringUnit" : { "state" : "translated", "value" : "Λήψη Σεζόν 1" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Download S1" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Descargar T1" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Télécharger S1" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "S1をダウンロード" } }
+      }
+    },
+    "btn_play" : {
+      "comment" : "Button: play",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "تشغيل" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Abspielen" } },
+        "el" : { "stringUnit" : { "state" : "translated", "value" : "Αναπαραγωγή" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Play" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Reproducir" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Lecture" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "再生" } }
+      }
+    },
+    "btn_play_episode_1" : {
+      "comment" : "Button: play episode 1 with timestamp",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "تشغيل الحلقة 1 (38:14)" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Folge 1 abspielen (38:14)" } },
+        "el" : { "stringUnit" : { "state" : "translated", "value" : "Αναπαραγωγή Επ. 1 (38:14)" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Play Episode 1 (38:14)" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Reproducir episodio 1 (38:14)" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Lire l'épisode 1 (38:14)" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "第1話を再生 (38:14)" } }
+      }
+    },
+    "cast_and_crew" : {
+      "comment" : "Details: cast and crew header",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "طاقم العمل والممثلين" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "BESETZUNG" } },
+        "el" : { "stringUnit" : { "state" : "translated", "value" : "ΗΘΟΠΟΙΟΙ & ΣΥΝΤΕΛΕΣΤΕΣ" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "CAST & CREW" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "REPARTO Y EQUIPO" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "DISTRIBUTION" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "キャスト" } }
+      }
+    },
+    "choose_language_desc" : {
+      "comment" : "Settings: language description with RTL note",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "اختر لغتك المفضلة. يتم دعم اتجاه اليمين إلى اليسار (RTL) تلقائياً." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Wähle deine Sprache. Rechts-nach-links-Layout (RTL) wird automatisch unterstützt." } },
+        "el" : { "stringUnit" : { "state" : "translated", "value" : "Επιλέξτε τη γλώσσα σας. Υποστηρίζεται αυτόματη διάταξη RTL και LTR." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Select your language. RTL (Right-to-Left) layout is automatically supported." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Elige tu idioma. El diseño de derecha a izquierda (RTL) es automático." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Choisissez votre langue. La disposition de droite à gauche (RTL) est automatique." } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "言語を選択してください。右から左（RTL）レイアウトに自動対応します。" } }
+      }
+    },
+    "choose_theme_desc" : {
+      "comment" : "Settings: theme description",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "اختر مظهرك المفضل." } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Wähle dein bevorzugtes Erscheinungsbild." } },
+        "el" : { "stringUnit" : { "state" : "translated", "value" : "Επιλέξτε την εμφάνιση που προτιμάτε." } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Choose your visual appearance preference." } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Elige tu apariencia preferida." } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Choisissez votre apparence préférée." } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "お好みの表示を選択してください。" } }
+      }
+    },
+    "explore_curated_genres" : {
+      "comment" : "Explore: curated genres header",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "التصنيفات والمشاهد الصوتية المختارة" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "KURATIERTE GENRES & KLANGWELTEN" } },
+        "el" : { "stringUnit" : { "state" : "translated", "value" : "ΕΠΙΛΕΓΜΕΝΑ ΕΙΔΗ & ΗΧΟΤΟΠΙΑ" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "CURATED GENRES & SOUNDSCAPES" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "GÉNEROS Y PAISAJES SONOROS" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "GENRES ET PAYSAGES SONORES" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "厳選ジャンル&サウンドスケープ" } }
+      }
+    },
+    "nav_downloads" : {
+      "comment" : "Navigation: downloads",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "التنزيلات" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Downloads" } },
+        "el" : { "stringUnit" : { "state" : "translated", "value" : "Λήψεις" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Downloads" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Descargas" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Téléchargements" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ダウンロード" } }
+      }
+    },
+    "nav_explore" : {
+      "comment" : "Navigation: explore tab",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "استكشاف" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Entdecken" } },
+        "el" : { "stringUnit" : { "state" : "translated", "value" : "Εξερεύνηση" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Explore" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Explorar" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Explorer" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "探索" } }
+      }
+    },
+    "nav_home" : {
+      "comment" : "Navigation: home tab",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "الرئيسية" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Start" } },
+        "el" : { "stringUnit" : { "state" : "translated", "value" : "Αρχική" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Home" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Inicio" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Accueil" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "ホーム" } }
+      }
+    },
+    "nav_myspace" : {
+      "comment" : "Navigation: my space tab",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "مساحتي" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Mein Bereich" } },
+        "el" : { "stringUnit" : { "state" : "translated", "value" : "Ο Χώρος μου" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "My Space" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Mi Espacio" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Mon espace" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "マイスペース" } }
+      }
+    },
+    "nav_spatial" : {
+      "comment" : "Navigation: spatial lounge tab",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "الصوت المكاني" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Spatial Lounge" } },
+        "el" : { "stringUnit" : { "state" : "translated", "value" : "Χωρικός Ήχος" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Spatial Lounge" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Sala Espacial" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Salon spatial" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "空間オーディオ" } }
+      }
+    },
+    "player_next_episode" : {
+      "comment" : "Player: next episode",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "الحلقة التالية" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Nächste Folge" } },
+        "el" : { "stringUnit" : { "state" : "translated", "value" : "Επόμενο Επεισόδιο" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Next Episode" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Siguiente episodio" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Épisode suivant" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "次のエピソード" } }
+      }
+    },
+    "quick_settings_title" : {
+      "comment" : "Settings: dialog title",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "اللغة والمظهر" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Sprache & Design" } },
+        "el" : { "stringUnit" : { "state" : "translated", "value" : "Γλώσσα & Εμφάνιση" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Language & Theme Mode" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Idioma y tema" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Langue et thème" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "言語とテーマ" } }
+      }
+    },
+    "search_placeholder" : {
+      "comment" : "Search: input placeholder",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "ابحث عن العناوين، الممثلين، العوالم…" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Titel, Schauspieler, Welten suchen…" } },
+        "el" : { "stringUnit" : { "state" : "translated", "value" : "Αναζήτηση τίτλων, ηθοποιών, κόσμων…" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Search titles, actors, spatial worlds…" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Busca títulos, actores, mundos…" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Rechercher titres, acteurs, mondes…" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "タイトル・俳優・世界を検索…" } }
+      }
+    },
+    "search_subtitle" : {
+      "comment" : "Search: subtitle",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "ابحث عن إصدارات 4K و8K ودولبي أتموس والصوت المكاني" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Finde 4K-, 8K-, Dolby-Atmos- und Spatial-Master-Tracks" } },
+        "el" : { "stringUnit" : { "state" : "translated", "value" : "Βρείτε 4K, 8K, Dolby Atmos και Spatial Master κομμάτια" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Find 4K, 8K, Dolby Atmos, and Spatial Master tracks" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Encuentra pistas 4K, 8K, Dolby Atmos y maestras espaciales" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Trouvez des pistes 4K, 8K, Dolby Atmos et Spatial Master" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "4K・8K・Dolby Atmos・空間マスタートラックを探す" } }
+      }
+    },
+    "search_title" : {
+      "comment" : "Search: title",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "البحث في العوالم السينمائية" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Realitäten suchen" } },
+        "el" : { "stringUnit" : { "state" : "translated", "value" : "Αναζήτηση Πραγματικοτήτων" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Search Realities" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Buscar realidades" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Explorer les réalités" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "世界を検索" } }
+      }
+    },
+    "search_trending_queries" : {
+      "comment" : "Search: trending header",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "عمليات البحث الشائعة" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "BELIEBTE SUCHEN" } },
+        "el" : { "stringUnit" : { "state" : "translated", "value" : "ΔΗΜΟΦΙΛΕΙΣ ΑΝΑΖΗΤΗΣΕΙΣ" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "TRENDING SEARCHES" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "BÚSQUEDAS EN TENDENCIA" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "RECHERCHES TENDANCES" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "急上昇の検索" } }
+      }
+    },
+    "section_because_you_watched" : {
+      "comment" : "Home: because you watched header",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "لأنك شاهدت بليد رانر 2099" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "WEIL SIE BLADE RUNNER 2099 GESCHAUT HABEN" } },
+        "el" : { "stringUnit" : { "state" : "translated", "value" : "ΕΠΕΙΔΗ ΕΙΔΑΤΕ ΤΟ BLADE RUNNER 2099" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "BECAUSE YOU WATCHED BLADE RUNNER 2099" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "PORQUE VISTE BLADE RUNNER 2099" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "PARCE QUE VOUS AVEZ VU BLADE RUNNER 2099" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "『ブレードランナー 2099』をご覧の方へ" } }
+      }
+    },
+    "section_continue_watching" : {
+      "comment" : "Home: continue watching header",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "متابعة المشاهدة" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "WEITER ANSEHEN" } },
+        "el" : { "stringUnit" : { "state" : "translated", "value" : "ΣΥΝΕΧΙΣΤΕ ΤΗΝ ΠΡΟΒΟΛΗ" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "CONTINUE WATCHING" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "SEGUIR VIENDO" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "REPRENDRE" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "視聴を続ける" } }
+      }
+    },
+    "section_offline_vault" : {
+      "comment" : "My Space: offline vault header",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "الخزنة المكانية وبدون اتصال" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "OFFLINE- & SPATIAL-TRESOR" } },
+        "el" : { "stringUnit" : { "state" : "translated", "value" : "ΧΩΡΙΚΗ & OFFLINE ΘΥΡΙΔΑ" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "OFFLINE & SPATIAL VAULT" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "BÓVEDA SIN CONEXIÓN Y ESPACIAL" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "COFFRE HORS LIGNE ET SPATIAL" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "オフライン&空間ボールト" } }
+      }
+    },
+    "section_saved_universes" : {
+      "comment" : "My Space: saved universes header",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "العوالم المحفوظة" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "GESPEICHERTE UNIVERSEN" } },
+        "el" : { "stringUnit" : { "state" : "translated", "value" : "ΑΠΟΘΗΚΕΥΜΕΝΑ ΣΥΜΠΑΝΤΑ" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "SAVED UNIVERSES" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "UNIVERSOS GUARDADOS" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "UNIVERS ENREGISTRÉS" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "保存済みユニバース" } }
+      }
+    },
+    "section_spatial_audio" : {
+      "comment" : "Home: spatial audio header",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "صالة الصوت المكاني 360°" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "SPATIAL-AUDIO-LOUNGE" } },
+        "el" : { "stringUnit" : { "state" : "translated", "value" : "ΑΙΘΟΥΣΑ ΧΩΡΙΚΟΥ ΗΧΟΥ 360°" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "SPATIAL AUDIO LOUNGE" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "SALA DE AUDIO ESPACIAL" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "SALON AUDIO SPATIAL" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "空間オーディオラウンジ" } }
+      }
+    },
+    "section_trending_now" : {
+      "comment" : "Home: trending header",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "أفضل 10 أعمال سينمائية واقعية" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "TOP 10 REALITY-KINO" } },
+        "el" : { "stringUnit" : { "state" : "translated", "value" : "TOP 10 ΣΤΟΝ ΧΩΡΙΚΟ ΚΙΝΗΜΑΤΟΓΡΑΦΟ" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "TOP 10 IN REALITY CINEMA" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "TOP 10 DEL CINE REALIDAD" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "TOP 10 DU CINÉMA RÉEL" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "リアリティシネマ TOP10" } }
+      }
+    },
+    "spatial_lounge_subtitle" : {
+      "comment" : "Spatial lounge: subtitle",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "مؤثرات دولبي أتموس 360° غامرة واستماع مباشر" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Immersive 360°-Dolby-Atmos-Klangwelten und Live-Vorstellung" } },
+        "el" : { "stringUnit" : { "state" : "translated", "value" : "Καθηλωτικός ήχος 360° Dolby Atmos και ζωντανή ακρόαση" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Immersive 360° Dolby Atmos soundscapes and live audition" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Paisajes sonoros inmersivos 360° Dolby Atmos y audición en vivo" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Paysages sonores immersifs 360° Dolby Atmos et écoute en direct" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "没入感のある360°Dolby Atmosサウンドとライブ試聴" } }
+      }
+    },
+    "spatial_lounge_title" : {
+      "comment" : "Spatial lounge: title",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "صالة الصوت المكاني" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Spatial-Audio-Lounge" } },
+        "el" : { "stringUnit" : { "state" : "translated", "value" : "Αίθουσα Χωρικού Ήχου" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Spatial Audio Lounge" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Sala de audio espacial" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Salon audio spatial" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "空間オーディオラウンジ" } }
+      }
+    },
+    "tab_episodes" : {
+      "comment" : "Details: episodes tab",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "الحلقات" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Folgen" } },
+        "el" : { "stringUnit" : { "state" : "translated", "value" : "Επεισόδια" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Episodes" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Episodios" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Épisodes" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "エピソード" } }
+      }
+    },
+    "tab_language" : {
+      "comment" : "Settings: language tab",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "اللغة" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Sprache" } },
+        "el" : { "stringUnit" : { "state" : "translated", "value" : "Γλώσσα" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Language" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Idioma" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Langue" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "言語" } }
+      }
+    },
+    "tab_more_like_this" : {
+      "comment" : "Details: more like this tab",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "أعمال مشابهة" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Ähnliche Titel" } },
+        "el" : { "stringUnit" : { "state" : "translated", "value" : "Παρόμοια Έργα" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "More Like This" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Similares" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Titres similaires" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "関連作品" } }
+      }
+    },
+    "tab_theme" : {
+      "comment" : "Settings: theme tab",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "المظهر" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Design" } },
+        "el" : { "stringUnit" : { "state" : "translated", "value" : "Θέμα" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Theme" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Tema" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Thème" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "テーマ" } }
+      }
+    },
+    "tab_trailers_extras" : {
+      "comment" : "Details: trailers tab",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "الإعلانات والمقاطع الإضافية" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Trailer & Extras" } },
+        "el" : { "stringUnit" : { "state" : "translated", "value" : "Τρέιλερ & Έξτρα" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Trailers & Extras" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Tráilers y extras" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Bandes-annonces et bonus" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "予告編・特典映像" } }
+      }
+    },
+    "theme_dark" : {
+      "comment" : "Settings: dark theme",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "سينمائي داكن (حجر السج)" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Kinodunkel (Obsidian)" } },
+        "el" : { "stringUnit" : { "state" : "translated", "value" : "Σκοτεινό Κινηματογραφικό (Οψιδιανός)" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Cinematic Dark (Obsidian)" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Oscuro cinematográfico (Obsidiana)" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Sombre cinéma (Obsidienne)" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "シネマティックダーク（黒曜石）" } }
+      }
+    },
+    "theme_light" : {
+      "comment" : "Settings: light theme",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "مكاني فاتح (كوارتز)" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Spatial-Hell (Quarz)" } },
+        "el" : { "stringUnit" : { "state" : "translated", "value" : "Φωτεινό Χωρικό (Χαλαζίας)" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Spatial Light (Quartz)" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Claro espacial (Cuarzo)" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Clair spatial (Quartz)" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "空間ライト（水晶）" } }
+      }
+    },
+    "theme_system" : {
+      "comment" : "Settings: system theme",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "تلقائي حسب النظام" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Systemstandard" } },
+        "el" : { "stringUnit" : { "state" : "translated", "value" : "Προεπιλογή συστήματος" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "System Default" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Automático del sistema" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Système" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "システム設定" } }
+      }
+    },
+    "widget_size_large" : {
+      "comment" : "Widgets: large size label",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "كبير (4×4) مركز السينما والمختارات" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Groß (4×4) Kinozentrale & Auswahl" } },
+        "el" : { "stringUnit" : { "state" : "translated", "value" : "Μεγάλο (4×4) Κέντρο Σινεμά & Επιλογές" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Large (4×4) Cinema Hub & Recent Picks" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Grande (4×4) centro de cine y selección" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Grand (4×4) cinéma et sélection" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "大（4×4）シネマハブとおすすめ" } }
+      }
+    },
+    "widget_size_medium" : {
+      "comment" : "Widgets: medium size label",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "متوسط (4×2) التشغيل الحالي والتقدم" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Mittel (4×2) läuft & Fortschritt" } },
+        "el" : { "stringUnit" : { "state" : "translated", "value" : "Μεσαίο (4×2) Τώρα Παίζει & Πρόοδος" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Medium (4×2) Now Playing & Progress" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Mediano (4×2) en reproducción y progreso" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Moyen (4×2) en cours et progression" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "中（4×2）再生中と進行状況" } }
+      }
+    },
+    "widget_size_small" : {
+      "comment" : "Widgets: small size label",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "صغير (2×2) استئناف سريع مدمج" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Klein (2×2) zum Fortsetzen" } },
+        "el" : { "stringUnit" : { "state" : "translated", "value" : "Μικρό (2×2) Συμπαγές Γρήγορης Συνέχειας" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Small (2×2) Compact Quick Resume" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Pequeño (2×2) para retomar rápido" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Petit (2×2) reprise rapide" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "小（2×2）クイック再開" } }
+      }
+    },
+    "widgets_showcase_subtitle" : {
+      "comment" : "Widgets: showcase subtitle",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "معاينة ودجات السينما الصغيرة (2x2) والمتوسطة (4x2) والكبيرة (4x4)" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Vorschau kleiner (2x2), mittlerer (4x2) und großer (4x4) Kino-Widgets" } },
+        "el" : { "stringUnit" : { "state" : "translated", "value" : "Προεπισκόπηση μικρών (2x2), μεσαίων (4x2) και μεγάλων (4x4) widgets" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Preview Small (2x2), Medium (4x2), and Large (4x4) cinema widgets" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Vista previa de widgets de cine pequeños (2x2), medianos (4x2) y grandes (4x4)" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Aperçu des widgets cinéma petits (2x2), moyens (4x2) et grands (4x4)" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "小（2x2）・中（4x2）・大（4x4）シネマウィジェットのプレビュー" } }
+      }
+    },
+    "widgets_showcase_title" : {
+      "comment" : "Widgets: showcase title",
+      "extractionState" : "manual",
+      "localizations" : {
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "ودجات الشاشة الرئيسية متعددة الأحجام" } },
+        "de" : { "stringUnit" : { "state" : "translated", "value" : "Widgets in mehreren Größen" } },
+        "el" : { "stringUnit" : { "state" : "translated", "value" : "Γραφικά Στοιχεία Πολλαπλών Μεγεθών" } },
+        "en" : { "stringUnit" : { "state" : "translated", "value" : "Multi-Size Home Widgets" } },
+        "es" : { "stringUnit" : { "state" : "translated", "value" : "Widgets de varios tamaños" } },
+        "fr" : { "stringUnit" : { "state" : "translated", "value" : "Widgets multi-tailles" } },
+        "ja" : { "stringUnit" : { "state" : "translated", "value" : "マルチサイズウィジェット" } }
+      }
+    }
+  },
+  "version" : "1.0"
+}

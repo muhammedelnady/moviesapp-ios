@@ -1,0 +1,24 @@
+{
+  "originHash" : "464b9cfd5e98c2537a31cf6ef1c9d3bf6c5612fd82fcd3a3b9e1a8b708b2fccc",
+  "pins" : [
+    {
+      "identity" : "google-cast-sdk",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/SRGSSR/google-cast-sdk",
+      "state" : {
+        "revision" : "3aeee2495b3bb03737d5105dbf21afdd6b267658",
+        "version" : "4.8.3"
+      }
+    },
+    {
+      "identity" : "kingfisher",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/onevcat/Kingfisher.git",
+      "state" : {
+        "revision" : "2ef543ee21d63734e1c004ad6c870255e8716c50",
+        "version" : "7.12.0"
+      }
+    }
+  ],
+  "version" : 3
+}

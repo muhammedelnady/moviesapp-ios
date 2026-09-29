@@ -1,0 +1,1082 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		400000000000000000000001 /* MoviesApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 500000000000000000000003 /* MoviesApp.swift */; };
+		400000000000000000000005 /* Movie.swift in Sources */ = {isa = PBXBuildFile; fileRef = 500000000000000000000007 /* Movie.swift */; };
+		400000000000000000000099 /* Resource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 500000000000000000000099 /* Resource.swift */; };
+		400000000000000000000008 /* MovieStaticDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 500000000000000000000010 /* MovieStaticDataSource.swift */; };
+		400000000000000000000009 /* AppStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 500000000000000000000011 /* AppStore.swift */; };
+		400000000000000000000002 /* Kingfisher in Frameworks */ = {isa = PBXBuildFile; productRef = 600000000000000000000003 /* Kingfisher */; };
+		400000000000000000000003 /* GoogleCast in Frameworks */ = {isa = PBXBuildFile; productRef = 600000000000000000000004 /* GoogleCast */; };
+		400000000000000000000004 /* ScaffoldTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 500000000000000000000006 /* ScaffoldTests.swift */; };
+		400000000000000000000006 /* DomainModelsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 500000000000000000000008 /* DomainModelsTests.swift */; };
+		400000000000000000000007 /* StaticDataTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 500000000000000000000009 /* StaticDataTests.swift */; };
+		400000000000000000000010 /* AppStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 500000000000000000000012 /* AppStoreTests.swift */; };
+		400000000000000000000011 /* Repositories.swift in Sources */ = {isa = PBXBuildFile; fileRef = 500000000000000000000013 /* Repositories.swift */; };
+		400000000000000000000012 /* UseCases.swift in Sources */ = {isa = PBXBuildFile; fileRef = 500000000000000000000014 /* UseCases.swift */; };
+		400000000000000000000013 /* RepositoryImpls.swift in Sources */ = {isa = PBXBuildFile; fileRef = 500000000000000000000015 /* RepositoryImpls.swift */; };
+		400000000000000000000015 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 500000000000000000000017 /* Theme.swift */; };
+		400000000000000000000016 /* Route.swift in Sources */ = {isa = PBXBuildFile; fileRef = 500000000000000000000018 /* Route.swift */; };
+		400000000000000000000017 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 500000000000000000000019 /* ContentView.swift */; };
+		400000000000000000000018 /* LiquidBottomDock.swift in Sources */ = {isa = PBXBuildFile; fileRef = 500000000000000000000020 /* LiquidBottomDock.swift */; };
+		400000000000000000000014 /* UseCasesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 500000000000000000000016 /* UseCasesTests.swift */; };
+		400000000000000000000019 /* RouteTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 500000000000000000000021 /* RouteTests.swift */; };
+		400000000000000000000039 /* ViewModelTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 500000000000000000000041 /* ViewModelTests.swift */; };
+		400000000000000000000020 /* AppThemeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 500000000000000000000022 /* AppThemeViewModel.swift */; };
+		400000000000000000000021 /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 500000000000000000000023 /* HomeViewModel.swift */; };
+		400000000000000000000022 /* ExploreViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 500000000000000000000024 /* ExploreViewModel.swift */; };
+		400000000000000000000023 /* MovieDetailsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 500000000000000000000025 /* MovieDetailsViewModel.swift */; };
+		400000000000000000000024 /* PlayerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 500000000000000000000026 /* PlayerViewModel.swift */; };
+		400000000000000000000025 /* MySpaceViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 500000000000000000000027 /* MySpaceViewModel.swift */; };
+		400000000000000000000026 /* DIContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 500000000000000000000028 /* DIContainer.swift */; };
+		400000000000000000000027 /* HomeScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 500000000000000000000029 /* HomeScreen.swift */; };
+		400000000000000000000028 /* ExploreScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 500000000000000000000030 /* ExploreScreen.swift */; };
+		400000000000000000000029 /* MovieDetailsScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 500000000000000000000031 /* MovieDetailsScreen.swift */; };
+		400000000000000000000030 /* PlayerScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 500000000000000000000032 /* PlayerScreen.swift */; };
+		400000000000000000000031 /* SpatialLoungeScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 500000000000000000000033 /* SpatialLoungeScreen.swift */; };
+		400000000000000000000032 /* MySpaceScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 500000000000000000000034 /* MySpaceScreen.swift */; };
+		400000000000000000000033 /* MovieCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 500000000000000000000035 /* MovieCard.swift */; };
+		400000000000000000000034 /* HolographicRankCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 500000000000000000000036 /* HolographicRankCard.swift */; };
+		400000000000000000000035 /* SpatialAudioCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 500000000000000000000037 /* SpatialAudioCard.swift */; };
+		400000000000000000000036 /* EqualizerWaveBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 500000000000000000000038 /* EqualizerWaveBar.swift */; };
+		400000000000000000000037 /* LanguageThemeDialog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 500000000000000000000039 /* LanguageThemeDialog.swift */; };
+		400000000000000000000038 /* WidgetsPreviewModal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 500000000000000000000040 /* WidgetsPreviewModal.swift */; };
+		400000000000000000000040 /* MoviesIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 500000000000000000000042 /* MoviesIntents.swift */; };
+		400000000000000000000041 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 500000000000000000000043 /* Localizable.xcstrings */; };
+		400000000000000000000060 /* ImageAssets in Resources */ = {isa = PBXBuildFile; fileRef = 500000000000000000000060 /* ImageAssets */; };
+		400000000000000000000042 /* MoviesWidgetShared.swift in Sources */ = {isa = PBXBuildFile; fileRef = 500000000000000000000044 /* MoviesWidgetShared.swift */; };
+		400000000000000000000043 /* MoviesSmallWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 500000000000000000000045 /* MoviesSmallWidget.swift */; };
+		400000000000000000000044 /* MoviesMediumWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 500000000000000000000046 /* MoviesMediumWidget.swift */; };
+		400000000000000000000045 /* MoviesLargeWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 500000000000000000000047 /* MoviesLargeWidget.swift */; };
+		400000000000000000000046 /* MoviesWidgetsBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 500000000000000000000048 /* MoviesWidgetsBundle.swift */; };
+		400000000000000000000047 /* MoviesWidgets.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = 500000000000000000000051 /* MoviesWidgets.appex */; };
+		400000000000000000000048 /* SmokeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 500000000000000000000050 /* SmokeTests.swift */; };
+		400000000000000000000088 /* HomeScreenUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 500000000000000000000088 /* HomeScreenUITests.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		200000000000000000000004 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 100000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 200000000000000000000001;
+			remoteInfo = MoviesApp;
+		};
+		200000000000000000000012 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 100000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 200000000000000000000001;
+			remoteInfo = MoviesApp;
+		};
+		200000000000000000000013 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 100000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 200000000000000000000010;
+			remoteInfo = MoviesWidgets;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		300000000000000000000013 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				400000000000000000000047 /* MoviesWidgets.appex in Embed App Extensions */,
+			);
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		500000000000000000000001 /* MoviesApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MoviesApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		500000000000000000000002 /* MoviesAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MoviesAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		500000000000000000000003 /* MoviesApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoviesApp.swift; sourceTree = "<group>"; };
+		500000000000000000000007 /* Movie.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Movie.swift; sourceTree = "<group>"; };
+		500000000000000000000099 /* Resource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Resource.swift; sourceTree = "<group>"; };
+		500000000000000000000010 /* MovieStaticDataSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieStaticDataSource.swift; sourceTree = "<group>"; };
+		500000000000000000000011 /* AppStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStore.swift; sourceTree = "<group>"; };
+		500000000000000000000004 /* Secrets.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Secrets.xcconfig; sourceTree = "<group>"; };
+		500000000000000000000005 /* Secrets.example.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Secrets.example.xcconfig; sourceTree = "<group>"; };
+		500000000000000000000006 /* ScaffoldTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScaffoldTests.swift; sourceTree = "<group>"; };
+		500000000000000000000008 /* DomainModelsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DomainModelsTests.swift; sourceTree = "<group>"; };
+		500000000000000000000009 /* StaticDataTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StaticDataTests.swift; sourceTree = "<group>"; };
+		500000000000000000000012 /* AppStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStoreTests.swift; sourceTree = "<group>"; };
+		500000000000000000000013 /* Repositories.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Repositories.swift; sourceTree = "<group>"; };
+		500000000000000000000014 /* UseCases.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UseCases.swift; sourceTree = "<group>"; };
+		500000000000000000000015 /* RepositoryImpls.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RepositoryImpls.swift; sourceTree = "<group>"; };
+		500000000000000000000017 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		500000000000000000000018 /* Route.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Route.swift; sourceTree = "<group>"; };
+		500000000000000000000019 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		500000000000000000000020 /* LiquidBottomDock.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiquidBottomDock.swift; sourceTree = "<group>"; };
+		500000000000000000000016 /* UseCasesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UseCasesTests.swift; sourceTree = "<group>"; };
+		500000000000000000000021 /* RouteTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RouteTests.swift; sourceTree = "<group>"; };
+		500000000000000000000041 /* ViewModelTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewModelTests.swift; sourceTree = "<group>"; };
+		500000000000000000000022 /* AppThemeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppThemeViewModel.swift; sourceTree = "<group>"; };
+		500000000000000000000023 /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		500000000000000000000024 /* ExploreViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExploreViewModel.swift; sourceTree = "<group>"; };
+		500000000000000000000025 /* MovieDetailsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieDetailsViewModel.swift; sourceTree = "<group>"; };
+		500000000000000000000026 /* PlayerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerViewModel.swift; sourceTree = "<group>"; };
+		500000000000000000000027 /* MySpaceViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MySpaceViewModel.swift; sourceTree = "<group>"; };
+		500000000000000000000028 /* DIContainer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DIContainer.swift; sourceTree = "<group>"; };
+		500000000000000000000029 /* HomeScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeScreen.swift; sourceTree = "<group>"; };
+		500000000000000000000030 /* ExploreScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExploreScreen.swift; sourceTree = "<group>"; };
+		500000000000000000000031 /* MovieDetailsScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieDetailsScreen.swift; sourceTree = "<group>"; };
+		500000000000000000000032 /* PlayerScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerScreen.swift; sourceTree = "<group>"; };
+		500000000000000000000033 /* SpatialLoungeScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpatialLoungeScreen.swift; sourceTree = "<group>"; };
+		500000000000000000000034 /* MySpaceScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MySpaceScreen.swift; sourceTree = "<group>"; };
+		500000000000000000000035 /* MovieCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieCard.swift; sourceTree = "<group>"; };
+		500000000000000000000036 /* HolographicRankCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HolographicRankCard.swift; sourceTree = "<group>"; };
+		500000000000000000000037 /* SpatialAudioCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpatialAudioCard.swift; sourceTree = "<group>"; };
+		500000000000000000000038 /* EqualizerWaveBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EqualizerWaveBar.swift; sourceTree = "<group>"; };
+		500000000000000000000039 /* LanguageThemeDialog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LanguageThemeDialog.swift; sourceTree = "<group>"; };
+		500000000000000000000040 /* WidgetsPreviewModal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WidgetsPreviewModal.swift; sourceTree = "<group>"; };
+		500000000000000000000042 /* MoviesIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoviesIntents.swift; sourceTree = "<group>"; };
+		500000000000000000000043 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings-catalog; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		500000000000000000000053 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		500000000000000000000044 /* MoviesWidgetShared.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoviesWidgetShared.swift; sourceTree = "<group>"; };
+		500000000000000000000045 /* MoviesSmallWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoviesSmallWidget.swift; sourceTree = "<group>"; };
+		500000000000000000000046 /* MoviesMediumWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoviesMediumWidget.swift; sourceTree = "<group>"; };
+		500000000000000000000047 /* MoviesLargeWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoviesLargeWidget.swift; sourceTree = "<group>"; };
+		500000000000000000000048 /* MoviesWidgetsBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoviesWidgetsBundle.swift; sourceTree = "<group>"; };
+		500000000000000000000049 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		500000000000000000000050 /* SmokeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmokeTests.swift; sourceTree = "<group>"; };
+		500000000000000000000088 /* HomeScreenUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeScreenUITests.swift; sourceTree = "<group>"; };
+		500000000000000000000051 /* MoviesWidgets.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = MoviesWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		500000000000000000000052 /* MoviesAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MoviesAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		300000000000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				400000000000000000000002 /* Kingfisher in Frameworks */,
+				400000000000000000000003 /* GoogleCast in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		300000000000000000000005 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		300000000000000000000008 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		300000000000000000000011 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		100000000000000000000002 /* MoviesApp */ = {
+			isa = PBXGroup;
+			children = (
+				100000000000000000000003 /* MoviesApp */,
+				100000000000000000000006 /* MoviesAppTests */,
+				100000000000000000000025 /* MoviesWidgets */,
+				100000000000000000000026 /* MoviesAppUITests */,
+				100000000000000000000008 /* Frameworks */,
+				100000000000000000000007 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		100000000000000000000003 /* MoviesApp */ = {
+			isa = PBXGroup;
+			children = (
+				100000000000000000000004 /* App */,
+				100000000000000000000011 /* Data */,
+				100000000000000000000009 /* Domain */,
+				100000000000000000000017 /* Theme */,
+				100000000000000000000018 /* Presentation */,
+				100000000000000000000005 /* Resources */,
+			);
+			path = MoviesApp;
+			sourceTree = "<group>";
+		};
+		500000000000000000000060 /* ImageAssets */ = {
+			isa = PBXFileReference;
+			lastKnownFileType = folder;
+			path = ImageAssets;
+			sourceTree = "<group>";
+		};
+		100000000000000000000004 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				500000000000000000000003 /* MoviesApp.swift */,
+				500000000000000000000019 /* ContentView.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		100000000000000000000005 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				500000000000000000000004 /* Secrets.xcconfig */,
+				500000000000000000000005 /* Secrets.example.xcconfig */,
+				500000000000000000000043 /* Localizable.xcstrings */,						500000000000000000000053 /* Info.plist */,
+						500000000000000000000060 /* ImageAssets */,
+				);
+				path = Resources;
+			sourceTree = "<group>";
+		};
+		100000000000000000000024 /* agent */ = {
+			isa = PBXGroup;
+			children = (
+				500000000000000000000042 /* MoviesIntents.swift */,
+			);
+			path = agent;
+			sourceTree = "<group>";
+		};
+		100000000000000000000025 /* MoviesWidgets */ = {
+			isa = PBXGroup;
+			children = (
+				500000000000000000000044 /* MoviesWidgetShared.swift */,
+				500000000000000000000045 /* MoviesSmallWidget.swift */,
+				500000000000000000000046 /* MoviesMediumWidget.swift */,
+				500000000000000000000047 /* MoviesLargeWidget.swift */,
+				500000000000000000000048 /* MoviesWidgetsBundle.swift */,
+				500000000000000000000049 /* Info.plist */,
+			);
+			path = MoviesWidgets;
+			sourceTree = "<group>";
+		};
+		100000000000000000000026 /* MoviesAppUITests */ = {
+			isa = PBXGroup;
+			children = (
+				500000000000000000000050 /* SmokeTests.swift */,
+				500000000000000000000088 /* HomeScreenUITests.swift */,
+			);
+			path = MoviesAppUITests;
+			sourceTree = "<group>";
+		};
+		100000000000000000000009 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				100000000000000000000010 /* Models */,
+				100000000000000000000014 /* Repositories */,
+				100000000000000000000015 /* UseCases */,
+				100000000000000000000024 /* agent */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		100000000000000000000010 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				500000000000000000000007 /* Movie.swift */,
+				500000000000000000000099 /* Resource.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		100000000000000000000011 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				100000000000000000000012 /* Static */,
+				100000000000000000000013 /* Local */,
+				100000000000000000000016 /* Repositories */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		100000000000000000000012 /* Static */ = {
+			isa = PBXGroup;
+			children = (
+				500000000000000000000010 /* MovieStaticDataSource.swift */,
+			);
+			path = Static;
+			sourceTree = "<group>";
+		};
+		100000000000000000000013 /* Local */ = {
+			isa = PBXGroup;
+			children = (
+				500000000000000000000011 /* AppStore.swift */,
+			);
+			path = Local;
+			sourceTree = "<group>";
+		};
+		100000000000000000000014 /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				500000000000000000000013 /* Repositories.swift */,
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		100000000000000000000015 /* UseCases */ = {
+			isa = PBXGroup;
+			children = (
+				500000000000000000000014 /* UseCases.swift */,
+			);
+			path = UseCases;
+			sourceTree = "<group>";
+		};
+		100000000000000000000016 /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				500000000000000000000015 /* RepositoryImpls.swift */,
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		100000000000000000000017 /* Theme */ = {
+			isa = PBXGroup;
+			children = (
+				500000000000000000000017 /* Theme.swift */,
+			);
+			path = Theme;
+			sourceTree = "<group>";
+		};
+		100000000000000000000018 /* Presentation */ = {
+			isa = PBXGroup;
+			children = (
+				100000000000000000000019 /* Navigation */,
+				100000000000000000000020 /* Components */,
+				100000000000000000000021 /* ViewModels */,
+				100000000000000000000022 /* Screens */,
+				100000000000000000000023 /* DI */,
+			);
+			path = Presentation;
+			sourceTree = "<group>";
+		};
+		100000000000000000000019 /* Navigation */ = {
+			isa = PBXGroup;
+			children = (
+				500000000000000000000018 /* Route.swift */,
+			);
+			path = Navigation;
+			sourceTree = "<group>";
+		};
+		100000000000000000000020 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				500000000000000000000020 /* LiquidBottomDock.swift */,
+				500000000000000000000035 /* MovieCard.swift */,
+				500000000000000000000036 /* HolographicRankCard.swift */,
+				500000000000000000000037 /* SpatialAudioCard.swift */,
+				500000000000000000000038 /* EqualizerWaveBar.swift */,
+				500000000000000000000039 /* LanguageThemeDialog.swift */,
+				500000000000000000000040 /* WidgetsPreviewModal.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		100000000000000000000021 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				500000000000000000000022 /* AppThemeViewModel.swift */,
+				500000000000000000000023 /* HomeViewModel.swift */,
+				500000000000000000000024 /* ExploreViewModel.swift */,
+				500000000000000000000025 /* MovieDetailsViewModel.swift */,
+				500000000000000000000026 /* PlayerViewModel.swift */,
+				500000000000000000000027 /* MySpaceViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		100000000000000000000022 /* Screens */ = {
+			isa = PBXGroup;
+			children = (
+				500000000000000000000029 /* HomeScreen.swift */,
+				500000000000000000000030 /* ExploreScreen.swift */,
+				500000000000000000000031 /* MovieDetailsScreen.swift */,
+				500000000000000000000032 /* PlayerScreen.swift */,
+				500000000000000000000033 /* SpatialLoungeScreen.swift */,
+				500000000000000000000034 /* MySpaceScreen.swift */,
+			);
+			path = Screens;
+			sourceTree = "<group>";
+		};
+		100000000000000000000023 /* DI */ = {
+			isa = PBXGroup;
+			children = (
+				500000000000000000000028 /* DIContainer.swift */,
+			);
+			path = DI;
+			sourceTree = "<group>";
+		};
+		100000000000000000000006 /* MoviesAppTests */ = {
+			isa = PBXGroup;
+			children = (
+				500000000000000000000006 /* ScaffoldTests.swift */,
+				500000000000000000000008 /* DomainModelsTests.swift */,
+				500000000000000000000009 /* StaticDataTests.swift */,
+				500000000000000000000012 /* AppStoreTests.swift */,
+				500000000000000000000016 /* UseCasesTests.swift */,
+				500000000000000000000021 /* RouteTests.swift */,
+				500000000000000000000041 /* ViewModelTests.swift */,
+			);
+			path = MoviesAppTests;
+			sourceTree = "<group>";
+		};
+		100000000000000000000007 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				500000000000000000000001 /* MoviesApp.app */,
+				500000000000000000000002 /* MoviesAppTests.xctest */,
+				500000000000000000000051 /* MoviesWidgets.appex */,
+				500000000000000000000052 /* MoviesAppUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		100000000000000000000008 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		200000000000000000000001 /* MoviesApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 700000000000000000000011 /* Build configuration list for PBXNativeTarget "MoviesApp" */;
+			buildPhases = (
+				300000000000000000000001 /* Sources */,
+				300000000000000000000002 /* Frameworks */,
+				300000000000000000000003 /* Resources */,
+				300000000000000000000013 /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				200000000000000000000015 /* PBXTargetDependency */,
+			);
+			name = MoviesApp;
+			packageProductDependencies = (
+				600000000000000000000003 /* Kingfisher */,
+				600000000000000000000004 /* GoogleCast */,
+			);
+			productName = MoviesApp;
+			productReference = 500000000000000000000001 /* MoviesApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		200000000000000000000002 /* MoviesAppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 700000000000000000000012 /* Build configuration list for PBXNativeTarget "MoviesAppTests" */;
+			buildPhases = (
+				300000000000000000000004 /* Sources */,
+				300000000000000000000005 /* Frameworks */,
+				300000000000000000000006 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				200000000000000000000003 /* PBXTargetDependency */,
+			);
+			name = MoviesAppTests;
+			packageProductDependencies = (
+			);
+			productName = MoviesAppTests;
+			productReference = 500000000000000000000002 /* MoviesAppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		200000000000000000000010 /* MoviesWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 700000000000000000000024 /* Build configuration list for PBXNativeTarget "MoviesWidgets" */;
+			buildPhases = (
+				300000000000000000000007 /* Sources */,
+				300000000000000000000008 /* Frameworks */,
+				300000000000000000000009 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MoviesWidgets;
+			packageProductDependencies = (
+			);
+			productName = MoviesWidgets;
+			productReference = 500000000000000000000051 /* MoviesWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		200000000000000000000011 /* MoviesAppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 700000000000000000000025 /* Build configuration list for PBXNativeTarget "MoviesAppUITests" */;
+			buildPhases = (
+				300000000000000000000010 /* Sources */,
+				300000000000000000000011 /* Frameworks */,
+				300000000000000000000012 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				200000000000000000000014 /* PBXTargetDependency */,
+			);
+			name = MoviesAppUITests;
+			packageProductDependencies = (
+			);
+			productName = MoviesAppUITests;
+			productReference = 500000000000000000000052 /* MoviesAppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		100000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2660;
+			TargetAttributes = {
+				200000000000000000000001 = {
+					CreatedOnToolsVersion = 26.6;
+				};
+				200000000000000000000002 = {
+					CreatedOnToolsVersion = 26.6;
+					TestTargetID = 200000000000000000000001;
+				};
+				200000000000000000000010 = {
+					CreatedOnToolsVersion = 26.6;
+				};
+				200000000000000000000011 = {
+					CreatedOnToolsVersion = 26.6;
+					TestTargetID = 200000000000000000000001;
+				};
+			};
+			};
+			buildConfigurationList = 700000000000000000000010 /* Build configuration list for PBXProject "MoviesApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				ar,
+				el,
+				es,
+				fr,
+				de,
+				ja,
+			);
+			mainGroup = 100000000000000000000002 /* MoviesApp */;
+			packageReferences = (
+				600000000000000000000001 /* XCRemoteSwiftPackageReference "Kingfisher" */,
+				600000000000000000000002 /* XCRemoteSwiftPackageReference "google-cast-sdk" */,
+			);
+			productRefGroup = 100000000000000000000007 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				200000000000000000000001 /* MoviesApp */,
+				200000000000000000000002 /* MoviesAppTests */,
+				200000000000000000000010 /* MoviesWidgets */,
+				200000000000000000000011 /* MoviesAppUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		300000000000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;				files = (
+					400000000000000000000041 /* Localizable.xcstrings in Resources */,
+					400000000000000000000060 /* ImageAssets in Resources */,
+				);
+				runOnlyForDeploymentPostprocessing = 0;
+		};
+		300000000000000000000006 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		300000000000000000000009 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		300000000000000000000012 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		300000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				400000000000000000000001 /* MoviesApp.swift in Sources */,
+				400000000000000000000005 /* Movie.swift in Sources */,
+				400000000000000000000099 /* Resource.swift in Sources */,
+				400000000000000000000008 /* MovieStaticDataSource.swift in Sources */,
+				400000000000000000000009 /* AppStore.swift in Sources */,
+				400000000000000000000011 /* Repositories.swift in Sources */,
+				400000000000000000000012 /* UseCases.swift in Sources */,
+				400000000000000000000013 /* RepositoryImpls.swift in Sources */,
+				400000000000000000000015 /* Theme.swift in Sources */,
+				400000000000000000000016 /* Route.swift in Sources */,
+				400000000000000000000017 /* ContentView.swift in Sources */,
+				400000000000000000000018 /* LiquidBottomDock.swift in Sources */,
+				400000000000000000000020 /* AppThemeViewModel.swift in Sources */,
+				400000000000000000000021 /* HomeViewModel.swift in Sources */,
+				400000000000000000000022 /* ExploreViewModel.swift in Sources */,
+				400000000000000000000023 /* MovieDetailsViewModel.swift in Sources */,
+				400000000000000000000024 /* PlayerViewModel.swift in Sources */,
+				400000000000000000000025 /* MySpaceViewModel.swift in Sources */,
+				400000000000000000000026 /* DIContainer.swift in Sources */,
+				400000000000000000000027 /* HomeScreen.swift in Sources */,
+				400000000000000000000028 /* ExploreScreen.swift in Sources */,
+				400000000000000000000029 /* MovieDetailsScreen.swift in Sources */,
+				400000000000000000000030 /* PlayerScreen.swift in Sources */,
+				400000000000000000000031 /* SpatialLoungeScreen.swift in Sources */,
+				400000000000000000000032 /* MySpaceScreen.swift in Sources */,
+				400000000000000000000033 /* MovieCard.swift in Sources */,
+				400000000000000000000034 /* HolographicRankCard.swift in Sources */,
+				400000000000000000000035 /* SpatialAudioCard.swift in Sources */,
+				400000000000000000000036 /* EqualizerWaveBar.swift in Sources */,
+				400000000000000000000037 /* LanguageThemeDialog.swift in Sources */,
+				400000000000000000000038 /* WidgetsPreviewModal.swift in Sources */,
+				400000000000000000000040 /* MoviesIntents.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		300000000000000000000007 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				400000000000000000000042 /* MoviesWidgetShared.swift in Sources */,
+				400000000000000000000043 /* MoviesSmallWidget.swift in Sources */,
+				400000000000000000000044 /* MoviesMediumWidget.swift in Sources */,
+				400000000000000000000045 /* MoviesLargeWidget.swift in Sources */,
+				400000000000000000000046 /* MoviesWidgetsBundle.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		300000000000000000000004 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				400000000000000000000004 /* ScaffoldTests.swift in Sources */,
+				400000000000000000000006 /* DomainModelsTests.swift in Sources */,
+				400000000000000000000007 /* StaticDataTests.swift in Sources */,
+				400000000000000000000010 /* AppStoreTests.swift in Sources */,
+				400000000000000000000014 /* UseCasesTests.swift in Sources */,
+				400000000000000000000019 /* RouteTests.swift in Sources */,
+				400000000000000000000039 /* ViewModelTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		300000000000000000000010 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				400000000000000000000048 /* SmokeTests.swift in Sources */,
+				400000000000000000000088 /* HomeScreenUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		200000000000000000000003 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 200000000000000000000001 /* MoviesApp */;
+			targetProxy = 200000000000000000000004 /* PBXContainerItemProxy */;
+		};
+		200000000000000000000014 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 200000000000000000000001 /* MoviesApp */;
+			targetProxy = 200000000000000000000012 /* PBXContainerItemProxy */;
+		};
+		200000000000000000000015 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 200000000000000000000010 /* MoviesWidgets */;
+			targetProxy = 200000000000000000000013 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		700000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		700000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		700000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 500000000000000000000005 /* Secrets.example.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MoviesApp/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nady.moviesapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		700000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 500000000000000000000005 /* Secrets.example.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MoviesApp/Resources/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nady.moviesapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		700000000000000000000005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nady.moviesapp.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MoviesApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MoviesApp";
+			};
+			name = Debug;
+		};
+		700000000000000000000006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nady.moviesapp.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MoviesApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MoviesApp";
+			};
+			name = Release;
+		};
+		700000000000000000000020 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MoviesWidgets/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nady.moviesapp.MoviesWidgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		700000000000000000000021 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MoviesWidgets/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nady.moviesapp.MoviesWidgets;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		700000000000000000000022 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nady.moviesapp.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = MoviesApp;
+			};
+			name = Debug;
+		};
+		700000000000000000000023 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nady.moviesapp.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = MoviesApp;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		700000000000000000000010 /* Build configuration list for PBXProject "MoviesApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				700000000000000000000001 /* Debug */,
+				700000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		700000000000000000000011 /* Build configuration list for PBXNativeTarget "MoviesApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				700000000000000000000003 /* Debug */,
+				700000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		700000000000000000000012 /* Build configuration list for PBXNativeTarget "MoviesAppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				700000000000000000000005 /* Debug */,
+				700000000000000000000006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		700000000000000000000024 /* Build configuration list for PBXNativeTarget "MoviesWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				700000000000000000000020 /* Debug */,
+				700000000000000000000021 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		700000000000000000000025 /* Build configuration list for PBXNativeTarget "MoviesAppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				700000000000000000000022 /* Debug */,
+				700000000000000000000023 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		600000000000000000000001 /* XCRemoteSwiftPackageReference "Kingfisher" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/onevcat/Kingfisher.git";
+			requirement = {
+				kind = exactVersion;
+				version = 7.12.0;
+			};
+		};
+		600000000000000000000002 /* XCRemoteSwiftPackageReference "google-cast-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SRGSSR/google-cast-sdk";
+			requirement = {
+				kind = exactVersion;
+				version = 4.8.3;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		600000000000000000000003 /* Kingfisher */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 600000000000000000000001 /* XCRemoteSwiftPackageReference "Kingfisher" */;
+			productName = Kingfisher;
+		};
+		600000000000000000000004 /* GoogleCast */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 600000000000000000000002 /* XCRemoteSwiftPackageReference "google-cast-sdk" */;
+			productName = GoogleCast;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 100000000000000000000001 /* Project object */;
+}
